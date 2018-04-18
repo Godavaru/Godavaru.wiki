@@ -46,5 +46,5 @@ profile | `g_profile [user]` | Check the profile of yourself or someone else. | 
 rep | `g_rep <user>` | Give reputation to a user (currently broken). | [Click me!](https://lars-is-the-love.of-my.life/o7VSQ3.png)
 sell | `g_sell <item or list>` | Sell an item or list items that can be sold. | [Click me!](https://lars-is-the-love.of-my.life/UqmYDZ.png)
 
-Thanks for reading Godavaru's command documentation, here's a cute image for your time 😄\
+##### Thanks for reading Godavaru's command documentation, here's a cute image for your time 😄\
 ![](https://s1.zerochan.net/Yayoi.%28Kantai.Collection%29.600.1691697.jpg) 
