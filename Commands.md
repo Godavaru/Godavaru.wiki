@@ -20,7 +20,7 @@ kiss | `g_kiss <members>` | Kiss that special someone!... or someones. Whatever 
 pat | `g_pat <members>` | *pats* | [Click me!](https://lars-is-the-love.of-my.life/XvhgNx.png)
 poke | `g_poke <members>` | When you just wanna be annoying to someone. | [Click me!](https://lars-is-the-love.of-my.life/Q4cnyj.png)
 shrug | `g_shrug` | idek anymore | [Click me!](https://lars-is-the-love.of-my.life/DMIEPl.png)
-slap | `g_slap <members>` | When someone just needs to shut up and wont, slap 'em. When someone does something bad, slap 'em. Life lesson? All things can be solved by slapping someone. 😄 | [Click me!](https://lars-is-the-love.of-my.life/qci17U.png)
+slap | `g_slap <members>` | When someone just needs to shut up and won't, slap 'em. When someone does something bad, slap 'em. Life lesson? All things can be solved by slapping someone. 😄 | [Click me!](https://lars-is-the-love.of-my.life/qci17U.png)
 sleep | `g_sleep <members>` | Is someone up late? Yell at them to sleep! (no this is not a lewd command, Lars) | [Click me!](https://lars-is-the-love.of-my.life/1GHZ2B.png)
 smile | `g_smile [members]` | 🎶 You make me smile like the sun, fall outta bed... 🎶 | [Click me!](https://lars-is-the-love.of-my.life/Bjvw8U.png)
 stare | `g_stare <members>` | All you can do is stare sometimes... | [Click me!](https://lars-is-the-love.of-my.life/OERpMd.png)
