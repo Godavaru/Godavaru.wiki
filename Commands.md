@@ -1,5 +1,3 @@
-![](https://s1.zerochan.net/Yayoi.%28Kantai.Collection%29.600.1691697.jpg) 
-
 Godavaru is a multipurpose Discord bot dedicated to generally making your life easier, with utility, information, and fun! Her current global prefixes are `g_` and `godavaru`, used like `g_help` and `godavaru help`. This can be changed using the `prefix` command, as explained later on.
 
 As of me writing this, Godavaru has `103` commands for you to use!~ These commands are split into `8` different categories.
@@ -30,3 +28,5 @@ tease | `g_tease <members>` | Hehehe. | [Click me!](https://lars-is-the-love.of-
 think | `g_think [members]` | Think thonk thunk. | [Click me!](https://lars-is-the-love.of-my.life/TGZW2p.png)
 triggered | `g_triggered [members]` | **REEEEEEEEEEEEEEEEEEEEEEEEE** | [Click me!](https://lars-is-the-love.of-my.life/F9plzt.png)
 wakeup | `g_wakeup <members>` | [...](https://genius.com/Evanescence-bring-me-to-life-lyrics) | [Click me!](https://lars-is-the-love.of-my.life/sVBY4d.png)
+
+![](https://s1.zerochan.net/Yayoi.%28Kantai.Collection%29.600.1691697.jpg) 
