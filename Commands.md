@@ -29,4 +29,21 @@ think | `g_think [members]` | Think thonk thunk. | [Click me!](https://lars-is-t
 triggered | `g_triggered [members]` | **REEEEEEEEEEEEEEEEEEEEEEEEE** | [Click me!](https://lars-is-the-love.of-my.life/F9plzt.png)
 wakeup | `g_wakeup <members>` | [...](https://genius.com/Evanescence-bring-me-to-life-lyrics) | [Click me!](https://lars-is-the-love.of-my.life/sVBY4d.png)
 
+# Currency
+Command | Usage | Description | Example(s)
+--- | --- | --- | ---
+balance | `g_balance [user]` | Check the balance of yourself or a user. | [Click me!](https://lars-is-the-love.of-my.life/k9vb3H.png)
+buy | `g_buy <item or list>` | Buy an item or use `list` to list all available items. | [Click me!](https://lars-is-the-love.of-my.life/aAWmSr.png)
+daily | `g_daily [user]` | Collect your daily credits or give them to another user. | [Click me](https://lars-is-the-love.of-my.life/uYUywe.png) and [me!](https://lars-is-the-love.of-my.life/OdFXxq.png)
+description | `g_description <description>` | Change your profile description. | [Click me!](https://lars-is-the-love.of-my.life/R8yZXN.png)
+divorce | `g_divorce` | 💔 | [Click me :(](https://lars-is-the-love.of-my.life/fQ6mms.png)
+gamble | `g_gamble <amount>` | Gamble your money away like the pleb you are. | [Click me!](https://lars-is-the-love.of-my.life/te5YAo.png)
+leaderboard | `g_leaderboard [rep]` | Check the money or rep leaderboard. | [Click me](https://lars-is-the-love.of-my.life/N52KdV.png) and [me!](https://lars-is-the-love.of-my.life/9UsoeX.png)
+loot | `g_loot` | Loot the current channel for goodies. | [Click me!](https://lars-is-the-love.of-my.life/YCC49u.png)
+marry | `g_marry <member>` | Marry someone! ❤️ | [Click me!](https://lars-is-the-love.of-my.life/J1c971.png)
+mine | `g_mine` | Mine with your pickaxe (requires a pickaxe) | [Click me!](https://lars-is-the-love.of-my.life/l8mb4I.png)
+profile | `g_profile [user]` | Check the profile of yourself or someone else. | [Click me!](https://lars-is-the-love.of-my.life/YpSQAr.png)
+rep | `g_rep <user>` | Give reputation to a user (currently broken). | [Click me!](https://lars-is-the-love.of-my.life/o7VSQ3.png)
+sell | `g_sell <item or list>` | Sell an item or list items that can be sold. | [Click me!](https://lars-is-the-love.of-my.life/UqmYDZ.png)
+
 ![](https://s1.zerochan.net/Yayoi.%28Kantai.Collection%29.600.1691697.jpg) 
